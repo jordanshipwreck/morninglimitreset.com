@@ -8,7 +8,7 @@
   <description>Morning Limit Reset is a daily weekday AI news show for builders. Opus, the flustered builder, and Astra, the systems engineer who flirts her way through the changelog, break down what shipped, what broke and what to try today, in about ten minutes. Every story comes with the repo, model name or install command, plus chapters and slides. The hosts are AI voices. Explicit: adult humor and language.</description>
   <copyright>© Jordan Stapp</copyright>
   <generator>mlr publish_public.sh</generator>
-  <lastBuildDate>Wed, 09 Dec 2026 18:08:53 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 19:18:32 +0000</lastBuildDate>
   <managingEditor>jordanshipwreck@gmail.com (Jordan Stapp)</managingEditor>
   <itunes:author>Jordan Stapp</itunes:author>
   <itunes:type>episodic</itunes:type>
@@ -26,41 +26,5 @@
   <podcast:medium>podcast</podcast:medium>
   <podcast:person role="host">Opus</podcast:person>
   <podcast:person role="host">Astra</podcast:person>
-  <item>
-    <title>Morning Limit Reset · Dec 9, 2026</title>
-    <link>https://morninglimitreset.com/episodes/2026-12-09/</link>
-    <description><![CDATA[<p>AI disclosure: the hosts, Opus and Astra, are AI-generated voices. Explicit: adult humor and language.</p><p>Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude Managed Agents get their own identity<br/>01:39 Codex CLI 0.175: Cloud tasks from scripts<br/>02:25 Claude Code 2.1.340: background computer use<br/>03:15 OpenRouter State of AI 2026<br/>04:42 vLLM 0.35.0<br/>05:20 Earshot: speech-to-text in a browser tab<br/>06:02 Sage-Evolve-35B<br/>06:25 Nano Banana 3: images in layers<br/>07:19 Repo radar: Basalt, OpenCLI, OpenWorker<br/>08:04 Anthropic limits crypto-breaking work<br/>08:47 NemesIIS: patch .NET Framework<br/>09:20 SPECTER3: embeddings for papers and patents<br/>09:37 Just Add Z: pictures to 3D characters<br/>10:05 A $25 AirPlay amp, rewired with Claude</p><p>Episode page with slides for every story: <a href="https://morninglimitreset.com/episodes/2026-12-09/">https://morninglimitreset.com/episodes/2026-12-09/</a></p>]]></description>
-    <content:encoded><![CDATA[<p>AI disclosure: the hosts, Opus and Astra, are AI-generated voices. Explicit: adult humor and language.</p><p>Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.</p><p>Chapters<br/>00:00 Intro<br/>00:12 Claude Managed Agents get their own identity<br/>01:39 Codex CLI 0.175: Cloud tasks from scripts<br/>02:25 Claude Code 2.1.340: background computer use<br/>03:15 OpenRouter State of AI 2026<br/>04:42 vLLM 0.35.0<br/>05:20 Earshot: speech-to-text in a browser tab<br/>06:02 Sage-Evolve-35B<br/>06:25 Nano Banana 3: images in layers<br/>07:19 Repo radar: Basalt, OpenCLI, OpenWorker<br/>08:04 Anthropic limits crypto-breaking work<br/>08:47 NemesIIS: patch .NET Framework<br/>09:20 SPECTER3: embeddings for papers and patents<br/>09:37 Just Add Z: pictures to 3D characters<br/>10:05 A $25 AirPlay amp, rewired with Claude</p><p>Episode page with slides for every story: <a href="https://morninglimitreset.com/episodes/2026-12-09/">https://morninglimitreset.com/episodes/2026-12-09/</a></p>]]></content:encoded>
-    <itunes:summary>AI disclosure: the hosts, Opus and Astra, are AI-generated voices. Explicit: adult humor and language.
-
-Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.
-
-Chapters
-00:00 Intro
-00:12 Claude Managed Agents get their own identity
-01:39 Codex CLI 0.175: Cloud tasks from scripts
-02:25 Claude Code 2.1.340: background computer use
-03:15 OpenRouter State of AI 2026
-04:42 vLLM 0.35.0
-05:20 Earshot: speech-to-text in a browser tab
-06:02 Sage-Evolve-35B
-06:25 Nano Banana 3: images in layers
-07:19 Repo radar: Basalt, OpenCLI, OpenWorker
-08:04 Anthropic limits crypto-breaking work
-08:47 NemesIIS: patch .NET Framework
-09:20 SPECTER3: embeddings for papers and patents
-09:37 Just Add Z: pictures to 3D characters
-10:05 A $25 AirPlay amp, rewired with Claude
-
-Episode page with slides for every story: https://morninglimitreset.com/episodes/2026-12-09/</itunes:summary>
-    <guid isPermaLink="false">mlr-2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 07:18:51 -0600</pubDate>
-    <enclosure url="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09.mp3" length="16002254" type="audio/mpeg"/>
-    <itunes:duration>10:48</itunes:duration>
-    <itunes:explicit>true</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <itunes:image href="https://morninglimitreset.com/cover.jpg"/>
-    <podcast:chapters url="https://morninglimitreset.com/chapters/2026-12-09.json" type="application/json+chapters"/>
-  </item>
 </channel>
 </rss>
