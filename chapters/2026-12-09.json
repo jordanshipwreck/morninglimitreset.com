@@ -1,0 +1,94 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Intro",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch00.jpg"
+  },
+  {
+   "startTime": 12.11,
+   "title": "Claude Managed Agents get their own identity",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch01.jpg",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview"
+  },
+  {
+   "startTime": 99.87,
+   "title": "Codex CLI 0.175: Cloud tasks from scripts",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch02.jpg",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0"
+  },
+  {
+   "startTime": 145.53,
+   "title": "Claude Code 2.1.340: background computer use",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch03.jpg",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+  },
+  {
+   "startTime": 195.21,
+   "title": "OpenRouter State of AI 2026",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch04.jpg",
+   "url": "https://openrouter.ai/state-of-ai/2026"
+  },
+  {
+   "startTime": 282.69,
+   "title": "vLLM 0.35.0",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch05.jpg",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+  },
+  {
+   "startTime": 320.73,
+   "title": "Earshot: speech-to-text in a browser tab",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch06.jpg",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+  },
+  {
+   "startTime": 362.44,
+   "title": "Sage-Evolve-35B",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch07.jpg",
+   "url": "https://huggingface.co/internlm/Sage-Evolve-35B"
+  },
+  {
+   "startTime": 385.78,
+   "title": "Nano Banana 3: images in layers",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch08.jpg",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  {
+   "startTime": 439.23,
+   "title": "Repo radar: Basalt, OpenCLI, OpenWorker",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch09.jpg",
+   "url": "https://github.com/trending?since=daily"
+  },
+  {
+   "startTime": 484.35,
+   "title": "Anthropic limits crypto-breaking work",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch10.jpg",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  {
+   "startTime": 527.75,
+   "title": "NemesIIS: patch .NET Framework",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch11.jpg",
+   "url": "https://openai.com/index/vulnerability-response-with-ai/"
+  },
+  {
+   "startTime": 560.09,
+   "title": "SPECTER3: embeddings for papers and patents",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch12.jpg",
+   "url": "https://huggingface.co/blog/allenai/specter3"
+  },
+  {
+   "startTime": 577.11,
+   "title": "Just Add Z: pictures to 3D characters",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch13.jpg",
+   "url": "https://github.com/lurkar/just-add-z"
+  },
+  {
+   "startTime": 605.09,
+   "title": "A $25 AirPlay amp, rewired with Claude",
+   "img": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch14.jpg",
+   "url": "https://scosman.net/blog/claude_and_i_rewired_a_20_year_old_amp"
+  }
+ ]
+}
