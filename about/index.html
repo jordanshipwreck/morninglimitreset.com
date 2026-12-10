@@ -7,10 +7,11 @@
 <meta name="description" content="About Morning Limit Reset: a daily AI news podcast for builders, hosted by AI voices Opus and Astra. Explicit.">
 <link rel="canonical" href="https://morninglimitreset.com/about/">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1b1d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121014" media="(prefers-color-scheme: dark)">
 <meta property="og:site_name" content="Morning Limit Reset">
 <meta property="og:type" content="website">
 <meta property="og:title" content="About · Morning Limit Reset">
@@ -23,31 +24,105 @@
 <meta name="twitter:image" content="https://morninglimitreset.com/assets/og.jpg">
 <link rel="alternate" type="application/rss+xml" title="Morning Limit Reset" href="https://morninglimitreset.com/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add("js");
+  var reduce=false;
+  try{reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
+  if(reduce) root.classList.add("reduce");
+  var theme="night";
+  try{
+    var saved=localStorage.getItem("mlr-theme");
+    theme=saved||(matchMedia("(prefers-color-scheme: light)").matches?"day":"night");
+    var qs=new URLSearchParams(location.search).get("theme");
+    if(qs==="night"||qs==="day") theme=qs;
+  }catch(e){}
+  root.setAttribute("data-theme", theme);
+  var skipBoot=false;
+  try{ skipBoot=new URLSearchParams(location.search).get("boot")==="0" || sessionStorage.getItem("mlr-booted")==="1"; }catch(e){}
+  if(!reduce && !skipBoot) root.classList.add("booting");
+  if(root.classList.contains("booting")){
+    setTimeout(function(){
+      root.classList.add("boot-leave");
+      setTimeout(function(){
+        root.classList.remove("booting","boot-leave");
+        var main=document.getElementById("content");
+        var header=document.querySelector("header.site");
+        if(main) main.inert=false;
+        if(header) header.inert=false;
+        try{sessionStorage.setItem("mlr-booted","1");}catch(e){}
+      }, 640);
+    }, 2100);
+  }
+})();
+</script>
 </head>
 <body>
-<header class="site"><div class="wrap">
-<a class="brand" href="/"><img src="/favicon-32.png" alt="" width="32" height="32">Morning Limit Reset</a>
-<nav><a href="/#episodes">Episodes</a><a href="/about/" aria-current="page">About</a><a href="/feed.xml">RSS</a></nav>
+<a class="skip" href="#content">Skip to content</a>
+<div class="boot">
+<div class="neon neon-boot arm" data-neon></div>
+<p>Powering the studio</p>
+<button type="button" class="boot-skip" data-boot-skip>Skip</button>
+</div>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="/">
+<span class="brand-mark"><img class="brand-fallback" src="/assets/brand/mark.svg" alt="" width="34" height="34"><span class="neon neon-mini arm" data-neon></span></span>
+<span class="brand-name">Morning Limit Reset</span>
+</a>
+<nav aria-label="Primary">
+<a href="/#episodes">Episodes</a>
+<a href="/#hosts">Hosts</a>
+<a href="/about/" aria-current="page">About</a>
+<a href="/feed.xml">RSS</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to the cream studio"><span class="theme-icon" aria-hidden="true"></span></button>
 </div></header>
-<main><div class="wrap">
+<main id="content">
+<section class="wall">
+<div class="neon neon-hero" data-neon></div>
+<p class="wall-kicker">About the show</p>
+</section>
+<section class="section wrap page-lead">
 <h1>About</h1>
 <p>Morning Limit Reset is a daily weekday AI news show for builders. Opus, the flustered builder, and Astra, the systems engineer who flirts her way through the changelog, break down what shipped, what broke and what to try today, in about ten minutes. Every story comes with the repo, model name or install command, plus chapters and slides. The hosts are AI voices. Explicit: adult humor and language.</p>
 <h2>The hosts</h2>
-<p><strong>Opus</strong> is the funny, flustered builder who tries everything the same morning it ships. <strong>Astra</strong> is the systems engineer who knows how it all fits together, and has opinions about it.</p>
-<p>Both hosts are AI-generated voices. The scripts are written from that day's releases, changelogs, repos and papers, with a source link for every story. Pause on any chapter to open the original.</p>
+<div class="hosts">
+<article class="host host-opus">
+<p class="who">Opus</p>
+<p class="role">The funny, flustered builder</p>
+<p>He tries everything the same morning it ships.</p>
+<blockquote><p>Go build something. See you tomorrow.</p></blockquote>
+</article>
+<article class="host host-astra">
+<p class="who">Astra</p>
+<p class="role">Witty, flirty, precise</p>
+<p>She knows how it all fits together, and has opinions about it.</p>
+<blockquote><p>That's the reset. Limits refilled.</p></blockquote>
+</article>
+</div>
 <h2>What to expect</h2>
-<ul><li>About ten minutes, every weekday morning.</li><li>Chapters for every story, each with a slide, so you can jump to what you care about.</li><li>Releases and APIs, image and video models, local inference, agent tooling and repo radar.</li></ul>
+<ul>
+<li>About ten minutes, every weekday morning.</li>
+<li>Chapters for every story, each with a slide, so you can jump to what you care about.</li>
+<li>Releases and APIs, image and video models, local inference, agent tooling and repo radar.</li>
+</ul>
+<p>Both hosts are AI-generated voices. The scripts are written from that day's releases, changelogs, repos and papers, with a source link for every story.</p>
 <p class="notice">Explicit: the audio has adult humor and language. This site and the show notes are clean. Voices are AI-generated and labeled as such.</p>
-<h2>Subscribe</h2>
-<div class="subs"><span class="btn soon" aria-disabled="true">Apple Podcasts</span><span class="btn soon" aria-disabled="true">Spotify</span><a class="btn" href="/feed.xml">RSS</a></div>
-<p class="small muted">Prefer another app? Paste <code>https://morninglimitreset.com/feed.xml</code> into any podcast app.</p>
+<h2>Listen</h2>
+<p>The show is in private testing. Paste the feed into any podcast app.</p>
+<p><a class="btn" href="/feed.xml">RSS feed</a></p>
+<p class="small muted">Feed address: <code>https://morninglimitreset.com/feed.xml</code></p>
 <h2>Contact</h2>
 <p>Made by <strong>Jordan Stapp</strong>. Email <a href="mailto:jordanshipwreck@gmail.com">jordanshipwreck@gmail.com</a>.</p>
-</div></main>
-<footer class="site"><div class="wrap">
+</section>
+</main>
+<footer class="site"><div class="wrap foot">
+<div class="neon neon-mini arm" data-neon aria-hidden="true"></div>
 <p>Morning Limit Reset is a daily show with AI-generated voices (Opus and Astra). It is explicit: adult humor and language. The site and show notes are written clean.</p>
 <p>&copy; 2026 Jordan Stapp · <a href="/feed.xml">RSS</a> · <a href="/about/">About</a></p>
 </div></footer>
-<script src="/assets/player.js" defer></script>
+<script src="/assets/site.js"></script>
+<script src="/assets/player.js"></script>
 </body>
 </html>

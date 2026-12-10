@@ -4,39 +4,131 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Morning Limit Reset · Dec 9, 2026 · Morning Limit Reset</title>
-<meta name="description" content="Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.">
+<meta name="description" content="Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.">
 <link rel="canonical" href="https://morninglimitreset.com/episodes/2026-12-09/">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1b1d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121014" media="(prefers-color-scheme: dark)">
 <meta property="og:site_name" content="Morning Limit Reset">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Morning Limit Reset · Dec 9, 2026 · Morning Limit Reset">
-<meta property="og:description" content="Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.">
+<meta property="og:description" content="Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.">
 <meta property="og:url" content="https://morninglimitreset.com/episodes/2026-12-09/">
 <meta property="og:image" content="https://morninglimitreset.com/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Morning Limit Reset · Dec 9, 2026 · Morning Limit Reset">
-<meta name="twitter:description" content="Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.">
+<meta name="twitter:description" content="Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.">
 <meta name="twitter:image" content="https://morninglimitreset.com/assets/og.jpg">
 <link rel="alternate" type="application/rss+xml" title="Morning Limit Reset" href="https://morninglimitreset.com/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "Morning Limit Reset \u00b7 Dec 9, 2026", "datePublished": "2026-12-09T07:18:51-06:00", "description": "Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.", "url": "https://morninglimitreset.com/episodes/2026-12-09/", "timeRequired": "PT648S", "associatedMedia": {"@type": "AudioObject", "contentUrl": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09.mp3", "encodingFormat": "audio/mpeg"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Morning Limit Reset", "url": "https://morninglimitreset.com/"}}</script>
-</head>
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add("js");
+  var reduce=false;
+  try{reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
+  if(reduce) root.classList.add("reduce");
+  var theme="night";
+  try{
+    var saved=localStorage.getItem("mlr-theme");
+    theme=saved||(matchMedia("(prefers-color-scheme: light)").matches?"day":"night");
+    var qs=new URLSearchParams(location.search).get("theme");
+    if(qs==="night"||qs==="day") theme=qs;
+  }catch(e){}
+  root.setAttribute("data-theme", theme);
+  var skipBoot=false;
+  try{ skipBoot=new URLSearchParams(location.search).get("boot")==="0" || sessionStorage.getItem("mlr-booted")==="1"; }catch(e){}
+  if(!reduce && !skipBoot) root.classList.add("booting");
+  if(root.classList.contains("booting")){
+    setTimeout(function(){
+      root.classList.add("boot-leave");
+      setTimeout(function(){
+        root.classList.remove("booting","boot-leave");
+        var main=document.getElementById("content");
+        var header=document.querySelector("header.site");
+        if(main) main.inert=false;
+        if(header) header.inert=false;
+        try{sessionStorage.setItem("mlr-booted","1");}catch(e){}
+      }, 640);
+    }, 2100);
+  }
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "Morning Limit Reset \u00b7 Dec 9, 2026", "datePublished": "2026-12-09T07:18:51-06:00", "description": "Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.", "url": "https://morninglimitreset.com/episodes/2026-12-09/", "timeRequired": "PT648S", "associatedMedia": {"@type": "AudioObject", "contentUrl": "https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09.mp3", "encodingFormat": "audio/mpeg"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Morning Limit Reset", "url": "https://morninglimitreset.com/"}}</script></head>
 <body>
-<header class="site"><div class="wrap">
-<a class="brand" href="/"><img src="/favicon-32.png" alt="" width="32" height="32">Morning Limit Reset</a>
-<nav><a href="/#episodes">Episodes</a><a href="/about/">About</a><a href="/feed.xml">RSS</a></nav>
+<a class="skip" href="#content">Skip to content</a>
+<div class="boot">
+<div class="neon neon-boot arm" data-neon></div>
+<p>Powering the studio</p>
+<button type="button" class="boot-skip" data-boot-skip>Skip</button>
+</div>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="/">
+<span class="brand-mark"><img class="brand-fallback" src="/assets/brand/mark.svg" alt="" width="34" height="34"><span class="neon neon-mini arm" data-neon></span></span>
+<span class="brand-name">Morning Limit Reset</span>
+</a>
+<nav aria-label="Primary">
+<a href="/#episodes">Episodes</a>
+<a href="/#hosts">Hosts</a>
+<a href="/about/">About</a>
+<a href="/feed.xml">RSS</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to the cream studio"><span class="theme-icon" aria-hidden="true"></span></button>
 </div></header>
-<main><div class="wrap">
-<p class="crumbs"><a href="/">&larr; All episodes</a></p><span class="pill">Wed, Dec 9, 2026</span><h1 style="margin-top:8px">Morning Limit Reset · Dec 9, 2026</h1><div class="muted small">10:48</div><p>Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter&#x27;s State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google&#x27;s Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic&#x27;s cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.</p><section class="card"><div data-player data-deeplink data-ep-title="Morning Limit Reset · Dec 9, 2026" data-cover="https://morninglimitreset.com/assets/cover-1000.jpg"><audio controls preload="metadata"><source src="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09.mp3" type="audio/mpeg">Your browser does not support audio playback. <a href="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09.mp3">Download the episode</a>.</audio><img class="slide" data-slide src="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch00.jpg" alt="Slide for the current chapter" width="700" height="700"><p class="slide-cap" data-slide-cap></p><ol class="chapters"><li data-t="0.0" data-title="Intro" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch00.jpg"><button class="ch" type="button"><span class="t">00:00</span><span class="ct">Intro</span></button></li><li data-t="12.11" data-title="Claude Managed Agents get their own identity" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch01.jpg"><button class="ch" type="button"><span class="t">00:12</span><span class="ct">Claude Managed Agents get their own identity</span></button> <a class="story" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="99.87" data-title="Codex CLI 0.175: Cloud tasks from scripts" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch02.jpg"><button class="ch" type="button"><span class="t">01:39</span><span class="ct">Codex CLI 0.175: Cloud tasks from scripts</span></button> <a class="story" href="https://github.com/openai/codex/releases/tag/rust-v0.175.0" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="145.53" data-title="Claude Code 2.1.340: background computer use" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch03.jpg"><button class="ch" type="button"><span class="t">02:25</span><span class="ct">Claude Code 2.1.340: background computer use</span></button> <a class="story" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="195.21" data-title="OpenRouter State of AI 2026" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch04.jpg"><button class="ch" type="button"><span class="t">03:15</span><span class="ct">OpenRouter State of AI 2026</span></button> <a class="story" href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="282.69" data-title="vLLM 0.35.0" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch05.jpg"><button class="ch" type="button"><span class="t">04:42</span><span class="ct">vLLM 0.35.0</span></button> <a class="story" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="320.73" data-title="Earshot: speech-to-text in a browser tab" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch06.jpg"><button class="ch" type="button"><span class="t">05:20</span><span class="ct">Earshot: speech-to-text in a browser tab</span></button> <a class="story" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="362.44" data-title="Sage-Evolve-35B" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch07.jpg"><button class="ch" type="button"><span class="t">06:02</span><span class="ct">Sage-Evolve-35B</span></button> <a class="story" href="https://huggingface.co/internlm/Sage-Evolve-35B" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="385.78" data-title="Nano Banana 3: images in layers" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch08.jpg"><button class="ch" type="button"><span class="t">06:25</span><span class="ct">Nano Banana 3: images in layers</span></button> <a class="story" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="439.23" data-title="Repo radar: Basalt, OpenCLI, OpenWorker" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch09.jpg"><button class="ch" type="button"><span class="t">07:19</span><span class="ct">Repo radar: Basalt, OpenCLI, OpenWorker</span></button> <a class="story" href="https://github.com/trending?since=daily" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="484.35" data-title="Anthropic limits crypto-breaking work" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch10.jpg"><button class="ch" type="button"><span class="t">08:04</span><span class="ct">Anthropic limits crypto-breaking work</span></button> <a class="story" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="527.75" data-title="NemesIIS: patch .NET Framework" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch11.jpg"><button class="ch" type="button"><span class="t">08:47</span><span class="ct">NemesIIS: patch .NET Framework</span></button> <a class="story" href="https://openai.com/index/vulnerability-response-with-ai/" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="560.09" data-title="SPECTER3: embeddings for papers and patents" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch12.jpg"><button class="ch" type="button"><span class="t">09:20</span><span class="ct">SPECTER3: embeddings for papers and patents</span></button> <a class="story" href="https://huggingface.co/blog/allenai/specter3" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="577.11" data-title="Just Add Z: pictures to 3D characters" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch13.jpg"><button class="ch" type="button"><span class="t">09:37</span><span class="ct">Just Add Z: pictures to 3D characters</span></button> <a class="story" href="https://github.com/lurkar/just-add-z" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li><li data-t="605.09" data-title="A $25 AirPlay amp, rewired with Claude" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch14.jpg"><button class="ch" type="button"><span class="t">10:05</span><span class="ct">A $25 AirPlay amp, rewired with Claude</span></button> <a class="story" href="https://scosman.net/blog/claude_and_i_rewired_a_20_year_old_amp" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li></ol></div></section><p class="muted small">Tap a chapter to jump to it. The slide changes as each story starts. "Source" opens the story's original link.</p><div class="subs"><span class="btn soon" aria-disabled="true">Apple Podcasts</span><span class="btn soon" aria-disabled="true">Spotify</span><a class="btn" href="/feed.xml">RSS</a></div><p class="notice">AI-voiced and explicit: Opus and Astra are AI-generated voices, and the audio has adult humor and language.</p><p class="small"></p>
-</div></main>
-<footer class="site"><div class="wrap">
+<main id="content">
+<section class="wall">
+<div class="neon neon-hero" data-neon></div>
+</section>
+<section class="section wrap">
+<p class="crumbs"><a href="/">&larr; All episodes</a></p>
+<span class="pill">Wed, Dec 9, 2026</span>
+<h1 style="margin-top:10px;font-size:clamp(2rem,5vw,3.2rem)">Morning Limit Reset · Dec 9, 2026</h1>
+<p class="muted small">10:48</p>
+<p>Wednesday, December 9. Opus and Astra cover workload authorization grants for Claude Managed Agents, Codex CLI 0.175 and Claude Code 2.1.340, OpenRouter's State of AI 2026, vLLM 0.35, Earshot, Sage-Evolve-35B, Google's Nano Banana 3, the Basalt, OpenCLI and OpenWorker repo radar, Anthropic's cryptanalysis safeguards, OpenAI and NemesIIS, SPECTER3, and the fun closers Just Add Z and a $25 AirPlay amp.</p>
+<div class="card"><div data-player data-deeplink data-ep-title="Morning Limit Reset · Dec 9, 2026" data-cover="https://morninglimitreset.com/assets/cover-1000.jpg">
+<audio controls preload="metadata"><source src="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09.mp3" type="audio/mpeg">Your browser does not support audio playback. <a href="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/morning-limit-reset-2026-12-09.mp3">Download the episode</a>.</audio>
+<div class="player-grid">
+<div>
+<img class="slide" data-slide src="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch00.jpg" alt="Slide for the current chapter" width="700" height="700">
+<p class="slide-cap" data-slide-cap></p>
+</div>
+<ol class="chapters">
+<li data-t="0.0" data-title="Intro" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch00.jpg"><button class="ch" type="button"><span class="t">00:00</span><span class="ct">Intro</span></button></li>
+<li data-t="12.11" data-title="Claude Managed Agents get their own identity" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch01.jpg"><button class="ch" type="button"><span class="t">00:12</span><span class="ct">Claude Managed Agents get their own identity</span></button> <a class="story" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="99.87" data-title="Codex CLI 0.175: Cloud tasks from scripts" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch02.jpg"><button class="ch" type="button"><span class="t">01:39</span><span class="ct">Codex CLI 0.175: Cloud tasks from scripts</span></button> <a class="story" href="https://github.com/openai/codex/releases/tag/rust-v0.175.0" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="145.53" data-title="Claude Code 2.1.340: background computer use" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch03.jpg"><button class="ch" type="button"><span class="t">02:25</span><span class="ct">Claude Code 2.1.340: background computer use</span></button> <a class="story" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="195.21" data-title="OpenRouter State of AI 2026" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch04.jpg"><button class="ch" type="button"><span class="t">03:15</span><span class="ct">OpenRouter State of AI 2026</span></button> <a class="story" href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="282.69" data-title="vLLM 0.35.0" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch05.jpg"><button class="ch" type="button"><span class="t">04:42</span><span class="ct">vLLM 0.35.0</span></button> <a class="story" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="320.73" data-title="Earshot: speech-to-text in a browser tab" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch06.jpg"><button class="ch" type="button"><span class="t">05:20</span><span class="ct">Earshot: speech-to-text in a browser tab</span></button> <a class="story" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="362.44" data-title="Sage-Evolve-35B" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch07.jpg"><button class="ch" type="button"><span class="t">06:02</span><span class="ct">Sage-Evolve-35B</span></button> <a class="story" href="https://huggingface.co/internlm/Sage-Evolve-35B" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="385.78" data-title="Nano Banana 3: images in layers" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch08.jpg"><button class="ch" type="button"><span class="t">06:25</span><span class="ct">Nano Banana 3: images in layers</span></button> <a class="story" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="439.23" data-title="Repo radar: Basalt, OpenCLI, OpenWorker" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch09.jpg"><button class="ch" type="button"><span class="t">07:19</span><span class="ct">Repo radar: Basalt, OpenCLI, OpenWorker</span></button> <a class="story" href="https://github.com/trending?since=daily" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="484.35" data-title="Anthropic limits crypto-breaking work" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch10.jpg"><button class="ch" type="button"><span class="t">08:04</span><span class="ct">Anthropic limits crypto-breaking work</span></button> <a class="story" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="527.75" data-title="NemesIIS: patch .NET Framework" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch11.jpg"><button class="ch" type="button"><span class="t">08:47</span><span class="ct">NemesIIS: patch .NET Framework</span></button> <a class="story" href="https://openai.com/index/vulnerability-response-with-ai/" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="560.09" data-title="SPECTER3: embeddings for papers and patents" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch12.jpg"><button class="ch" type="button"><span class="t">09:20</span><span class="ct">SPECTER3: embeddings for papers and patents</span></button> <a class="story" href="https://huggingface.co/blog/allenai/specter3" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="577.11" data-title="Just Add Z: pictures to 3D characters" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch13.jpg"><button class="ch" type="button"><span class="t">09:37</span><span class="ct">Just Add Z: pictures to 3D characters</span></button> <a class="story" href="https://github.com/lurkar/just-add-z" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+<li data-t="605.09" data-title="A $25 AirPlay amp, rewired with Claude" data-img="https://github.com/jordanshipwreck/morninglimitreset.com/releases/download/ep-2026-12-09/2026-12-09-v2-ch14.jpg"><button class="ch" type="button"><span class="t">10:05</span><span class="ct">A $25 AirPlay amp, rewired with Claude</span></button> <a class="story" href="https://scosman.net/blog/claude_and_i_rewired_a_20_year_old_amp" target="_blank" rel="noopener" title="Open the source">Source &#8599;</a></li>
+</ol>
+</div>
+</div></div>
+<p class="hint">Tap a chapter to jump to it. The slide changes as each story starts. Source opens the story's original link.</p>
+<p><a class="btn" href="/feed.xml">RSS feed</a></p>
+<p class="notice">AI-voiced and explicit: Opus and Astra are AI-generated voices, and the audio has adult humor and language.</p>
+<div class="signoff">
+<p>That's the reset. Limits refilled.</p>
+<p>Go build something. See you tomorrow.</p>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap foot">
+<div class="neon neon-mini arm" data-neon aria-hidden="true"></div>
 <p>Morning Limit Reset is a daily show with AI-generated voices (Opus and Astra). It is explicit: adult humor and language. The site and show notes are written clean.</p>
 <p>&copy; 2026 Jordan Stapp · <a href="/feed.xml">RSS</a> · <a href="/about/">About</a></p>
 </div></footer>
-<script src="/assets/player.js" defer></script>
+<script src="/assets/site.js"></script>
+<script src="/assets/player.js"></script>
 </body>
 </html>

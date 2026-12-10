@@ -13,7 +13,12 @@
       items.forEach(function(li,k){li.classList.toggle('active',k===i);});
       var li=items[i];if(!li)return;
       var img=li.getAttribute('data-img');
-      if(slide&&img){slide.src=img;slide.alt='Slide: '+li.getAttribute('data-title');}
+      if(slide&&img){
+        slide.src=img;slide.alt='Slide: '+li.getAttribute('data-title');
+        if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+          slide.classList.remove('is-swapping');void slide.offsetWidth;slide.classList.add('is-swapping');
+        }
+      }
       if(cap)cap.textContent=li.getAttribute('data-title');
       if('mediaSession' in navigator&&window.MediaMetadata){
         navigator.mediaSession.metadata=new MediaMetadata({title:li.getAttribute('data-title'),artist:'Morning Limit Reset',album:root.getAttribute('data-ep-title')||'Morning Limit Reset',artwork:[{src:(img||root.getAttribute('data-cover')),sizes:'1400x1400',type:'image/jpeg'}]});
