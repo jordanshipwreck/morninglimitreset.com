@@ -10,8 +10,7 @@
 <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121014" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121014">
 <meta property="og:site_name" content="Morning Limit Reset">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Not found · Morning Limit Reset">
@@ -31,14 +30,6 @@
   var reduce=false;
   try{reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
   if(reduce) root.classList.add("reduce");
-  var theme="night";
-  try{
-    var saved=localStorage.getItem("mlr-theme");
-    theme=saved||(matchMedia("(prefers-color-scheme: light)").matches?"day":"night");
-    var qs=new URLSearchParams(location.search).get("theme");
-    if(qs==="night"||qs==="day") theme=qs;
-  }catch(e){}
-  root.setAttribute("data-theme", theme);
   var skipBoot=false;
   try{ skipBoot=new URLSearchParams(location.search).get("boot")==="0" || sessionStorage.getItem("mlr-booted")==="1"; }catch(e){}
   if(!reduce && !skipBoot) root.classList.add("booting");
@@ -76,7 +67,6 @@
 <a href="/about/">About</a>
 <a href="/feed.xml">RSS</a>
 </nav>
-<button class="theme-toggle" type="button" data-theme-toggle aria-pressed="true" aria-label="Switch to the cream studio"><span class="theme-icon" aria-hidden="true"></span></button>
 </div></header>
 <main id="content">
 <section class="wall">

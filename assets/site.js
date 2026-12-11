@@ -1,4 +1,4 @@
-/* Studio motion: neon injection, theme, scroll reveals. No tracking. */
+/* Studio motion: neon injection and scroll reveals. No tracking. */
 (function () {
   var root = document.documentElement;
   var reduce = root.classList.contains("reduce");
@@ -65,23 +65,6 @@
         armHero();
       });
     }
-  }
-
-  var toggle = document.querySelector("[data-theme-toggle]");
-  function syncToggle(theme) {
-    if (!toggle) return;
-    var night = theme !== "day";
-    toggle.setAttribute("aria-pressed", night ? "true" : "false");
-    toggle.setAttribute("aria-label", night ? "Switch to the cream studio" : "Switch to the night studio");
-  }
-  syncToggle(root.getAttribute("data-theme") || "night");
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "day" ? "night" : "day";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("mlr-theme", next); } catch (e) {}
-      syncToggle(next);
-    });
   }
 
   function endBoot() {

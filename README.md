@@ -12,7 +12,7 @@ The show is in private testing. `feed.xml` is paused and lists no episodes. Do n
 python3 -m http.server 8765
 ```
 
-Open http://127.0.0.1:8765/ . `?theme=night` and `?theme=day` pick the studio. `&boot=0` skips the power-on curtain. GitHub Pages serves the same files with no build step.
+Open http://127.0.0.1:8765/ . The studio is always the night theme. `&boot=0` skips the power-on curtain. GitHub Pages serves the same files with no build step.
 
 ## Hero photo
 
@@ -26,4 +26,4 @@ Do not commit the source PNG.
 
 ## Shell
 
-The neon sign, theme, and motion live in `assets/style.css` and `assets/site.js`. Pages keep a `[data-neon]` placeholder for the sign and the existing `[data-player]` markup for chapters and slides. If `build_public.py` regenerates HTML, its templates need those hooks or the next nightly publish will overwrite this shell.
+The neon sign and motion live in `assets/style.css` and `assets/site.js`. Pages keep a `[data-neon]` placeholder for the sign and the existing `[data-player]` markup for chapters and slides. If `build_public.py` regenerates HTML, its templates need those hooks or the next nightly publish will overwrite this shell.

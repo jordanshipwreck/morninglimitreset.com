@@ -13,13 +13,6 @@
   --shadow:0 22px 50px rgba(0,0,0,.38);--focus:#f6b24a;--r:22px;
   color-scheme:dark;
 }
-html[data-theme="day"]{
-  --bg:#f6f2ea;--bg-2:#fffdf8;--paper:#fffdf8;--ink:#2b2d2f;--muted:#5c5456;--line:#e4ddd0;
-  --rose:#d9485f;--rose-ink:#9d2740;--rose-deep:#9d2740;--blush:#f8c4c8;--gold:#a56b12;--gold-ink:#7a4e08;
-  --violet:#6d28d9;--navy:#1f2a44;--opus:#1f2a44;--wall-a:#f8efe8;--wall-b:#f3e2da;
-  --shadow:0 18px 40px rgba(90,40,55,.12);--focus:#9d2740;
-  color-scheme:light;
-}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -30,12 +23,6 @@ body{
   background:
     radial-gradient(880px 420px at 50% -80px, rgba(255,70,130,.2), transparent 62%),
     radial-gradient(520px 340px at -10% 92%, rgba(123,47,208,.16), transparent 70%),
-    var(--bg);
-}
-html[data-theme="day"] body{
-  background:
-    radial-gradient(880px 420px at 50% -80px, rgba(255,170,190,.45), transparent 62%),
-    radial-gradient(520px 340px at -10% 92%, rgba(123,47,208,.08), transparent 70%),
     var(--bg);
 }
 img{max-width:100%;height:auto}
@@ -70,15 +57,6 @@ header.site{
 nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-left:auto}
 nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 2px}
 nav a:hover,nav a[aria-current="page"]{color:var(--ink)}
-.theme-toggle{
-  flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
-  background:var(--paper);color:var(--ink);cursor:pointer;
-  display:grid;place-items:center;
-  transition:transform .35s cubic-bezier(.34,1.56,.64,1);
-}
-.theme-toggle:hover{transform:rotate(-12deg) scale(1.06)}
-.theme-icon{width:18px;height:18px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb, var(--gold) 28%, transparent)}
-html[data-theme="night"] .theme-icon{background:transparent;box-shadow:inset -6px -2px 0 0 var(--blush)}
 
 /* Boot / loading */
 .boot{
@@ -309,7 +287,7 @@ footer.site a{color:var(--muted)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .btn,.ep-card,.host,.theme-toggle,.slide{transition:none}
+  .btn,.ep-card,.host,.slide{transition:none}
   .btn:hover,.ep-card:hover,.host:hover{transform:none}
   .wave span,.tube,.neon svg,.neon::before,.slide.is-swapping{animation:none !important}
   .tube{opacity:1 !important}
