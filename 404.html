@@ -7,10 +7,10 @@
 <meta name="description" content="Page not found.">
 <link rel="canonical" href="https://morninglimitreset.com/404.html">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1b1d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121014">
 <meta property="og:site_name" content="Morning Limit Reset">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Not found · Morning Limit Reset">
@@ -23,19 +23,68 @@
 <meta name="twitter:image" content="https://morninglimitreset.com/assets/og.jpg">
 <link rel="alternate" type="application/rss+xml" title="Morning Limit Reset" href="https://morninglimitreset.com/feed.xml">
 <link rel="stylesheet" href="/assets/style.css">
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add("js");
+  var reduce=false;
+  try{reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
+  if(reduce) root.classList.add("reduce");
+  var skipBoot=false;
+  try{ skipBoot=new URLSearchParams(location.search).get("boot")==="0" || sessionStorage.getItem("mlr-booted")==="1"; }catch(e){}
+  if(!reduce && !skipBoot) root.classList.add("booting");
+  if(root.classList.contains("booting")){
+    setTimeout(function(){
+      root.classList.add("boot-leave");
+      setTimeout(function(){
+        root.classList.remove("booting","boot-leave");
+        var main=document.getElementById("content");
+        var header=document.querySelector("header.site");
+        if(main) main.inert=false;
+        if(header) header.inert=false;
+        try{sessionStorage.setItem("mlr-booted","1");}catch(e){}
+      }, 640);
+    }, 2100);
+  }
+})();
+</script>
 </head>
 <body>
-<header class="site"><div class="wrap">
-<a class="brand" href="/"><img src="/favicon-32.png" alt="" width="32" height="32">Morning Limit Reset</a>
-<nav><a href="/#episodes">Episodes</a><a href="/about/">About</a><a href="/feed.xml">RSS</a></nav>
+<a class="skip" href="#content">Skip to content</a>
+<div class="boot">
+<div class="neon neon-boot arm" data-neon></div>
+<p>Powering the studio</p>
+<button type="button" class="boot-skip" data-boot-skip>Skip</button>
+</div>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="/">
+<span class="brand-mark"><img class="brand-fallback" src="/assets/brand/mark.svg" alt="" width="34" height="34"><span class="neon neon-mini arm" data-neon></span></span>
+<span class="brand-name">Morning Limit Reset</span>
+</a>
+<nav aria-label="Primary">
+<a href="/#episodes">Episodes</a>
+<a href="/#hosts">Hosts</a>
+<a href="/about/">About</a>
+<a href="/feed.xml">RSS</a>
+</nav>
 </div></header>
-<main><div class="wrap">
-<h1>Not found</h1><p>That page does not exist. <a href="/">Back to the episodes</a>.</p>
-</div></main>
-<footer class="site"><div class="wrap">
+<main id="content">
+<section class="wall">
+<div class="neon neon-hero" data-neon></div>
+<p class="wall-kicker">404</p>
+</section>
+<section class="section wrap">
+<h1>That page left the studio.</h1>
+<p>Nothing lives at this address. The sign is still on.</p>
+<p><a class="btn" href="/">Back to the show</a></p>
+</section>
+</main>
+<footer class="site"><div class="wrap foot">
+<div class="neon neon-mini arm" data-neon aria-hidden="true"></div>
 <p>Morning Limit Reset is a daily show with AI-generated voices (Opus and Astra). It is explicit: adult humor and language. The site and show notes are written clean.</p>
 <p>&copy; 2026 Jordan Stapp · <a href="/feed.xml">RSS</a> · <a href="/about/">About</a></p>
 </div></footer>
-<script src="/assets/player.js" defer></script>
+<script src="/assets/site.js"></script>
+<script src="/assets/player.js"></script>
 </body>
 </html>
